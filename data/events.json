@@ -11,7 +11,7 @@
       "status": "active",
       "banner_gradient": "from-[#0f3d4a] via-[#1a5c6e] to-[#e8c15a]",
       "text_panel_color": "#412814",
-      "image": "/assets/events/exquisite_collection/banner.png",
+      "image": "/assets/events/exquisite_collection/banner.jpg",
       "draw_cost_1x": 50,
       "draw_cost_10x": 500,
       "discount_draw_cost": {
@@ -76,92 +76,92 @@
       ],
       "shop_items": [
         {
-          "id": "bruno_the_purifier",
-          "name": "The Purifier",
-          "hero": "Bruno",
+          "id": "lylia_dragon_charmer",
+          "name": "Dragon Charmer",
+          "hero": "Lylia",
           "tier": "collector",
           "base_crest_cost": 800,
           "crest_cost": 720,
           "is_skin": true,
           "limit": 1,
-          "image": "/assets/skins/collector/bruno_the_purifier.png"
+          "image": "/assets/skins/collector/lylia_dragon_charmer.jpg"
         },
         {
-          "id": "hanabi_riverland_phoenix",
-          "name": "Riverland Phoenix",
-          "hero": "Hanabi",
+          "id": "wanwan_pixel_blast",
+          "name": "Pixel Blast",
+          "hero": "Wanwan",
           "tier": "collector",
           "base_crest_cost": 800,
           "crest_cost": 800,
           "is_skin": true,
           "limit": 1,
-          "image": "/assets/skins/collector/hanabi_riverland_phoenix.jpg"
+          "image": "/assets/skins/collector/wanwan_pixel_blast.jpg"
         },
         {
-          "id": "Louyi_elysium_guardian",
-          "name": "Elysium Guardian",
-          "hero": "Lou Yi",
+          "id": "hanzo_soulfire_netherlord",
+          "name": "Soulfire Netherlord",
+          "hero": "Hanzo",
           "tier": "collector",
           "base_crest_cost": 800,
           "crest_cost": 800,
           "is_skin": true,
           "limit": 1,
-          "image": "/assets/skins/collector/louyi_elysium_guardian.jpg"
+          "image": "/assets/skins/collector/hanzo_soulfire_netherlord.jpg"
         },
         {
-          "id": "atlus_mecha_infernus",
-          "name": "Mecha Infernus",
-          "hero": "Atlus",
+          "id": "ruby_prismatic_plume",
+          "name": "Prismatic Plume",
+          "hero": "Ruby",
           "tier": "collector",
           "base_crest_cost": 800,
           "crest_cost": 800,
           "is_skin": true,
           "limit": 1,
-          "image": "/assets/skins/collector/atlus_mecha_infernus.jpg"
+          "image": "/assets/skins/collector/ruby_prismatic_plume.jpg"
         },
         {
-          "id": "harley_dream_caster",
-          "name": "Dream Caster",
-          "hero": "Harley",
+          "id": "harith_psychic",
+          "name": "Psychic",
+          "hero": "Harith",
           "tier": "collector",
           "base_crest_cost": 800,
           "crest_cost": 800,
           "is_skin": true,
           "limit": 1,
-          "image": "/assets/skins/collector/harley_dream_caster.jpg"
+          "image": "/assets/skins/collector/harith_psychic.jpg"
         },
         {
-          "id": "lesley_stellaris_ghost",
-          "name": "Stellaris Ghost",
-          "hero": "Lesley",
+          "id": "kimmy_astrocat",
+          "name": "Astrocat",
+          "hero": "Kimmy",
           "tier": "luckybox",
           "base_crest_cost": 800,
           "crest_cost": 640,
           "is_skin": true,
           "limit": 1,
-          "image": "/assets/skins/luckybox/lesley_stellaris_ghost.jpg"
+          "image": "/assets/skins/luckybox/kimmy_astrocat.jpg"
         },
         {
-          "id": "zilong_changbanpo_commander",
-          "name": "Changbanpo Commander",
-          "hero": "Zilong",
+          "id": "chou_dragon_boy",
+          "name": "Dragon Boy",
+          "hero": "Chou",
           "tier": "luckybox",
           "base_crest_cost": 800,
           "crest_cost": 640,
           "is_skin": true,
           "limit": 1,
-          "image": "/assets/skins/luckybox/zilong_changbanpo_commander.jpg"
+          "image": "/assets/skins/luckybox/chou_dragon_boy.jpg"
         },
         {
-          "id": "zask_bone_flamen",
-          "name": "Bone Flamen",
-          "hero": "Zask",
+          "id": "miya_christmas_carnival",
+          "name": "Christmas Carnival",
+          "hero": "Miya",
           "tier": "luckybox",
           "base_crest_cost": 800,
           "crest_cost": 640,
           "is_skin": true,
           "limit": 1,
-          "image": "/assets/skins/luckybox/zask_bone_flamen.jpg"
+          "image": "/assets/skins/luckybox/miya_christmas_carnival.jpg"
         }
       ],
       "prize_pool": [
