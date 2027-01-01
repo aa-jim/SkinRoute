@@ -76,92 +76,92 @@
       ],
       "shop_items": [
         {
-          "id": "lylia_dragon_charmer",
-          "name": "Dragon Charmer",
-          "hero": "Lylia",
+          "id": "ixia_gilded-warden",
+          "name": "Gilded Warden",
+          "hero": "Ixia",
           "tier": "collector",
           "base_crest_cost": 800,
           "crest_cost": 720,
           "is_skin": true,
           "limit": 1,
-          "image": "/assets/skins/collector/lylia_dragon_charmer.jpg"
+          "image": "/assets/skins/collector/ixia_gilded-warden.jpg"
         },
         {
-          "id": "wanwan_pixel_blast",
-          "name": "Pixel Blast",
-          "hero": "Wanwan",
+          "id": "granger_agent-z",
+          "name": "Agent Z",
+          "hero": "Granger",
           "tier": "collector",
           "base_crest_cost": 800,
           "crest_cost": 800,
           "is_skin": true,
           "limit": 1,
-          "image": "/assets/skins/collector/wanwan_pixel_blast.jpg"
+          "image": "/assets/skins/collector/granger_agent-z.webp"
         },
         {
-          "id": "hanzo_soulfire_netherlord",
-          "name": "Soulfire Netherlord",
-          "hero": "Hanzo",
+          "id": "vexana_the-sun-empress",
+          "name": "The Sun Empress",
+          "hero": "Vexana",
           "tier": "collector",
           "base_crest_cost": 800,
           "crest_cost": 800,
           "is_skin": true,
           "limit": 1,
-          "image": "/assets/skins/collector/hanzo_soulfire_netherlord.jpg"
+          "image": "/assets/skins/collector/vexana_the-sun-empress.webp"
         },
         {
-          "id": "ruby_prismatic_plume",
-          "name": "Prismatic Plume",
-          "hero": "Ruby",
+          "id": "gusion_night-owl",
+          "name": "Night Owl",
+          "hero": "Gusion",
           "tier": "collector",
           "base_crest_cost": 800,
           "crest_cost": 800,
           "is_skin": true,
           "limit": 1,
-          "image": "/assets/skins/collector/ruby_prismatic_plume.jpg"
+          "image": "/assets/skins/collector/gusion_night-owl.webp"
         },
         {
-          "id": "harith_psychic",
-          "name": "Psychic",
-          "hero": "Harith",
+          "id": "khufra_volcanic-overlord",
+          "name": "Volcanic Overlord",
+          "hero": "Khufra",
           "tier": "collector",
           "base_crest_cost": 800,
           "crest_cost": 800,
           "is_skin": true,
           "limit": 1,
-          "image": "/assets/skins/collector/harith_psychic.jpg"
+          "image": "/assets/skins/collector/khufra_volcanic-overlord.webp"
         },
         {
-          "id": "kimmy_astrocat",
-          "name": "Astrocat",
-          "hero": "Kimmy",
+          "id": "change_lunar-magic",
+          "name": "Lunar Magic",
+          "hero": "Chang'e",
           "tier": "luckybox",
           "base_crest_cost": 800,
           "crest_cost": 640,
           "is_skin": true,
           "limit": 1,
-          "image": "/assets/skins/luckybox/kimmy_astrocat.jpg"
+          "image": "/assets/skins/luckybox/change_lunar-magic.webp"
         },
         {
-          "id": "chou_dragon_boy",
-          "name": "Dragon Boy",
-          "hero": "Chou",
+          "id": "claude_mecha-dragon",
+          "name": "Mecha Dragon",
+          "hero": "Claude",
           "tier": "luckybox",
           "base_crest_cost": 800,
           "crest_cost": 640,
           "is_skin": true,
           "limit": 1,
-          "image": "/assets/skins/luckybox/chou_dragon_boy.jpg"
+          "image": "/assets/skins/luckybox/claude_mecha-dragon.webp"
         },
         {
-          "id": "miya_christmas_carnival",
-          "name": "Christmas Carnival",
-          "hero": "Miya",
+          "id": "alice_wizardy_teacher",
+          "name": "Wizardy Teacher",
+          "hero": "Alice",
           "tier": "luckybox",
           "base_crest_cost": 800,
           "crest_cost": 640,
           "is_skin": true,
           "limit": 1,
-          "image": "/assets/skins/luckybox/miya_christmas_carnival.jpg"
+          "image": "/assets/skins/luckybox/alice_wizardy_teacher.webp"
         }
       ],
       "prize_pool": [
